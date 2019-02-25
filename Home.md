@@ -1,6 +1,6 @@
 Welcome to the CDShare wiki!
 <!--ts-->
-   * [gh-md-toc](#gh-md-toc)
+   * [iOS App Group](#iOS-App-Group)
    * [Table of contents](#table-of-contents)
    * [Installation](#installation)
    * [Usage](#usage)
